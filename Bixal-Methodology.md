@@ -1,5 +1,3 @@
-
-# Bixal Methodology
 Bixal's Methodology defines a guideine for Bixal employees to use in developing both digital and non digital work. Our methodology promotes a consistent taxonomy and human centered approach, a place from which to start solving problems for our clients and their constiutents, the American public.
 
 ## It's Your Tool
